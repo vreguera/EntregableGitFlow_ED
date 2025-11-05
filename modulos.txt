@@ -1,2 +1,3 @@
 Módulos centrales: DB actualizada
 Módulos centrales: mejoras rendimiento
+Nuevo módulo de informes
